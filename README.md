@@ -2,7 +2,9 @@
 
 Mini widget for the start.me start page: shows public IP, IPv4 (if available), country, and flag. Refreshes every 60 seconds and supports manual refresh.
 
-![Location widget](location-widget.png)
+![Location widget with example IPv6 and IPv4 addresses](location-widget.png)
+
+The preview uses documentation addresses and a simulated location.
 
 ## Features
 
